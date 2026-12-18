@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #17365d;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 640px;
+    margin: auto;
+    text-align: center;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+button {
+    padding: 12px 20px;
+    cursor: pointer;
+    background-color: #17365d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
